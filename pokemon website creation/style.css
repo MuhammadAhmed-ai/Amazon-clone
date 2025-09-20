@@ -24,12 +24,14 @@ header nav ul li {
     text-align: center;
     color: gray;
     padding: 10px;
+    border: 2px solid black;
 }
 
 .home-button i {
     display: inline;
     font-size: 20px;
     margin-bottom: 10px;
+    
 }
 
 .home-button span {
