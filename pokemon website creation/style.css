@@ -1,0 +1,40 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+
+header {
+    background-color: #e8e8e8;
+    text-align: center;
+    padding-top:8px;   
+    width: 100%;
+}
+
+header nav ul li {
+    display: inline;
+    padding-right: 0px;
+    margin-right: 0px;
+}
+
+.sub-nav {
+    background-color: rgb(197, 187, 187);
+    text-align: center;
+    color: gray;
+    padding: 10px;
+}
+
+.home-button i {
+    display: inline;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.home-button span {
+    font-size: 20px;
+}
+
+
+

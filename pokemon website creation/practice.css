@@ -1,0 +1,157 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Top Navigation */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 10px 20px;
+  border-bottom: 2px solid #ddd;
+}
+
+.top-nav .logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffcc00;
+}
+
+.top-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.top-links a:hover {
+  color: #e60012;
+}
+
+/* Secondary Nav */
+.main-nav {
+  display: flex;
+  justify-content: center;
+  background: #f7f7f7;
+  padding: 10px;
+ border-bottom: 3px solid #ddd;
+}
+
+.main-nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #444;
+  padding: 5px 10px;
+}
+
+.main-nav a.active {
+  background: #ddd;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #fff;
+}
+
+.hero .left img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.hero .right {
+  text-align: center;
+  max-width: 300px;
+}
+
+.hero .right img {
+  width: 200px;
+  display: block;
+  margin: 0 auto;
+}
+
+.hero .right p {
+  margin-top: 10px;
+  background: #ff3c00;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fff;
+      border-bottom: 2px solid #ddd;
+      padding: 10px 0;
+    }
+
+    /* Navbar items */
+    .navbar a {
+      text-decoration: none;
+      color: #333;
+      font-size: 15px;
+      margin: 0 20px;
+      display: flex;
+      align-items: center;
+     transition: color 0.3s ease;
+    }
+
+    .navbar a:hover {
+      color: #e60012; /* Pokémon red hover */
+    }
+
+    /* Icon style */
+    .navbar a i {
+      margin-right: 6px;
+      font-size: 18px;
+      color: #555;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-wrap: wrap;
+      }
+      .navbar a {
+        margin: 8px 15px;
+        font-size: 14px;
+      }
+    }
+
+    .divider {
+        width: 180px; /* Adjust thickness as needed */
+        background-color: #fce7e7; /* Choose your color */
+        height: 100vh; /* Or a specific height */
+        margin: 0 0px; /* Add spacing around the divider */
+    }
+
+.left-content {
+       border-right: 1px solid #ccc; /* Adjust thickness, style, color */
+        padding-right: 10px;
+}
+ .divider {
+        width: 180px; /* Adjust thickness as needed */
+        background-color: #fce7e7; /* Choose your color */
+        height: 100vh; /* Or a specific height */
+        float:left right ; /* Or use flexbox/grid for layout */
+        margin: 0 0px; /* Add spacing around the divider */
+    }

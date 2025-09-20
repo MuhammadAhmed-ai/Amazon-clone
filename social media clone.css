@@ -1,0 +1,159 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    background-color: white;
+}
+
+* {
+  margin: 0px;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body style */
+body {
+  background: #f2f2f2;
+  flex-direction: column;
+  display: flex;
+  justify-content: center;
+   align-items: center;
+  min-height: 120vh;
+}
+
+/* Card */
+.card {
+  background: white;
+  margin-top: 50px;
+  width: 800px;
+  padding: 20px;
+  border-radius: 12px;
+   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.profile img {
+  width: 50px;
+  height: 50px;
+ border-radius: 50px;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.details h3 {
+  font-size: 15px;
+  font-weight: bold;
+}
+.details .date {
+  font-size: 14px;
+  color: grey;
+}
+
+/* Post Content */
+.content p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+ .main-image {
+    width: 98%;
+    padding-left: 2%;
+ }
+
+ .insights {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    color: #2270d5;
+    margin: 16px 0px;
+    margin-bottom: 5px;
+ }
+ .boost-button {
+    background-color: #2270d5;
+    padding: 6px 8px;
+    border: none;
+    border-radius: 5%;
+    cursor: pointer;
+    font-weight: bolder;
+    color: white;
+    margin-bottom: 5px;
+ }
+ 
+ .reaction {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+  margin-bottom: 15px;
+ }
+
+ .reaction-icons .icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 4px;
+  margin-bottom: 15px;
+}
+
+.reaction-count {
+  margin-left: 8px;
+  font-weight: bold;
+}
+
+.shares {
+  color: #65676b;
+  margin-bottom: 15px;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+  margin-bottom: 12px;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  color: #65676b;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 5px 55px;
+}
+
+.action-btn:hover {
+  background-color: black;
+  border-radius: 5px;
+}
+
+.comment-box {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  margin-right: 10px;
+}
+
+.comment-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid black;
+  border-radius: 20px;
+  font-size: 14px;
+  background-color: #f0f2f5;
+}
+

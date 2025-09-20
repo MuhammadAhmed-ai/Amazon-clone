@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani replica form</title>
+</head>
+
+<body>
+    <center>
+        <h1>Saylani Registration form</h1>
+    </center>
+
+    <form action="backend.php"></form>
+    My name : <input type="Name">
+    <br>
+    <br>
+    Father name : <input type="Father">
+    <br>
+    <br>
+    MY Email : <input type="email">
+    <br>
+    <br>
+    Phone no : <input type="phone no">
+    <br>
+    <br>
+    Cnic no : <input type="Cnic no">
+    <br>
+    <br>
+    <div>
+        Date of Birth <input type="date">
+    </div>
+    <br>
+    <div>
+        Father CNIC (optional) <input type="father cnic (optional)">
+    </div>
+    <br>
+    <div>
+        <label for="country">Select Country</label>
+        <select id="country" name="country">
+            <option value="india">India</option>
+            <option value="pakistan">pakistan</option>
+            <option value="select country">select country</option>
+        </select>
+    </div>
+    <br>
+    <label for="city">select city</label>
+    <select name="city" id="city">
+        <option value="karachi">karachi</option>
+        <option value="lahore">lahore</option>
+        <option value="select city">select city</option>
+    </select>
+    <br>
+    <br>
+    <div>
+        <label for="course">selec course</label>
+        <select name="course" id="course">
+            <option value="select course">select course</option>
+        </select>
+    </div>
+    <br>
+    <br>
+    <div>
+        Gender: Male<input type="radio" name="My gender"> Female <input type="radio" name="My gender" </div>
+        <br>
+        <br>
+        <div>
+            <label for="do you have a laptop">do you have a laptop</label>
+            <select name="do you have a laptop" id="laptop">
+                <option value="yes">yes</option>
+                <option value="no">no</option>
+            </select>
+        </div>
+        <br>
+        <br>
+        <div class="container">
+        <h2>Upload Passport Size Photo</h2>
+        
+        <form action="#" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="photo">Picture</label>
+                <input type="file" name="photo" id="photo" accept=".jpg, .jpeg, .png" required>
+            </div>
+
+            <div class="instructions">
+                <ul>
+                    <li>With white or blue background</li>
+                    <li>File size must be less than 1MB</li>
+                    <li>File type: .jpg, .jpeg, .png</li>
+                    <li>Your face should be clearly visible</li>
+                </ul>
+            </div>
+  <div>
+                <button type="submit" class="upload-btn">Submit</button>
+            </div>
+        </form>
+    </div>
+
+   
+
+
+
+
+
+</body>
+
+</html>
